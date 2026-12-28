@@ -13,7 +13,7 @@
 
 ### About me
 
-I'm a hands-on PHP team lead and senior developer with **7+ years of professional PHP experience**, specializing in Laravel, CodeIgniter, MySQL, and REST APIs. My portfolio spans **40+ projects and 30+ clients**, including custom web applications, CMS modules, SaaS platforms, e-commerce systems, booking workflows, and business dashboards. At YNAPS, I led a team of five developers while remaining hands-on with complex client projects.
+I'm a hands-on PHP team lead and senior full-stack developer with **7+ years of professional PHP experience**, specializing in Laravel, CodeIgniter, MySQL, and REST APIs. My portfolio spans **40+ projects and 30+ clients**, including custom web applications, CMS modules, SaaS platforms, e-commerce systems, booking workflows, and business dashboards. At YNAPS, I led a team of five developers while owning complex client projects, technical problem-solving, code reviews, and delivery.
 
 My focus is on robust backend development, practical user experiences, and software that solves real business problems. I work with **PHP, Laravel, CodeIgniter, MySQL, JavaScript, jQuery, and Bootstrap**, and use AI-assisted tools to accelerate development while keeping quality and maintainability front and center.
 
@@ -30,7 +30,7 @@ My focus is on robust backend development, practical user experiences, and softw
 | **Additional project experience** | React and TypeScript (basic proficiency), Vite |
 | **Database** | MySQL, MariaDB, SQL, database design, query optimization |
 | **Technical leadership** | Task delegation, code reviews, mentoring, release coordination, stakeholder communication |
-| **Tools & workflow** | Git, GitHub, Composer, Postman, VS Code, AI-Assisted Development |
+| **Tools & workflow** | Git, GitHub, Composer, Postman, PHPUnit, functional testing, debugging, VS Code, AI-Assisted Development |
 | **Integrations** | Third-party APIs, payment gateways, authentication, automation |
 
 ### Professional experience
@@ -44,7 +44,7 @@ My focus is on robust backend development, practical user experiences, and softw
 - **Cloudesk Solutions — PHP Developer** · Feb 2019 – Dec 2019  
   Built database-driven websites and backend modules with PHP, CodeIgniter, Laravel, MySQL, and JavaScript; maintained features and supported deployments.
 - **Nolin BPO — Web Development Intern** · Early career  
-  Assisted with PHP, MySQL, frontend development, functional testing, debugging, and bug fixes.
+  Contributed to PHP and MySQL web development, frontend implementation, functional testing, debugging and bug fixes.
 
 ### Selected projects
 
