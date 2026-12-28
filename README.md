@@ -13,7 +13,7 @@
 
 ### About me
 
-I'm a hands-on PHP team lead and senior developer with **7+ years of professional PHP experience** building custom web applications, SaaS platforms, e-commerce systems, booking workflows, and business dashboards. At YNAPS (Mar 2022 – Jul 2026), I led five developers, coordinated releases, mentored team members, and took ownership of complex client projects.
+I'm a hands-on PHP team lead and senior developer with **7+ years of professional PHP experience**, specializing in Laravel, CodeIgniter, MySQL, and REST APIs. My portfolio spans **40+ projects and 30+ clients**, including custom web applications, CMS modules, SaaS platforms, e-commerce systems, booking workflows, and business dashboards. At YNAPS, I led a team of five developers while remaining hands-on with complex client projects.
 
 My focus is on robust backend development, practical user experiences, and software that solves real business problems. I work with **PHP, Laravel, CodeIgniter, MySQL, JavaScript, jQuery, and Bootstrap**, and use AI-assisted tools to accelerate development while keeping quality and maintainability front and center.
 
@@ -32,6 +32,19 @@ My focus is on robust backend development, practical user experiences, and softw
 | **Technical leadership** | Task delegation, code reviews, mentoring, release coordination, stakeholder communication |
 | **Tools & workflow** | Git, GitHub, Composer, Postman, VS Code, AI-Assisted Development |
 | **Integrations** | Third-party APIs, payment gateways, authentication, automation |
+
+### Professional experience
+
+- **YNAPS — Team Lead / Full-Stack Developer** · Mar 2022 – Jul 2026 · Remote  
+  Led five developers, delegated tasks, reviewed code, mentored the team, and coordinated releases. Took ownership of complex client projects to meet deadlines, developed CMS modules, APIs, dashboards, and payment integrations, optimized SQL, and resolved production issues.
+- **Tamkeen International Co. — Full-Stack Developer** · Jul 2020 – Sep 2024  
+  Developed and maintained Tamkeen Stores (Laravel), the internal dashboard (CodeIgniter 3), and REST APIs for Tamkeen Rider and the Tamkeen mobile apps. Started full-time and transitioned to part-time remote alongside YNAPS.
+- **Illustrious Tech — PHP Developer** · Dec 2019 – Jul 2020  
+  Independently delivered PHP backend features within deadlines and collaborated with frontend developers and SQA teams to integrate, test, and troubleshoot client applications.
+- **Cloudesk Solutions — PHP Developer** · Feb 2019 – Dec 2019  
+  Built database-driven websites and backend modules with PHP, CodeIgniter, Laravel, MySQL, and JavaScript; maintained features and supported deployments.
+- **Nolin BPO — Web Development Intern** · Early career  
+  Assisted with PHP, MySQL, frontend development, functional testing, debugging, and bug fixes.
 
 ### Selected projects
 
