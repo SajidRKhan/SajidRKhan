@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://sajidkhan.vercel.app">Portfolio</a> ·
-  <a href="https://sajidkhan.vercel.app/resume.pdf">Latest résumé (PDF)</a> ·
+  <a href="https://sajidkhan.vercel.app/Sajid_Khan_CV.pdf">Latest résumé (PDF)</a> ·
   <a href="https://www.linkedin.com/in/sajidrkhan/">LinkedIn</a> ·
   <a href="mailto:sajidkhanlive@outlook.com">Email</a>
 </p>
@@ -42,7 +42,7 @@ My focus is on robust backend development, practical user experiences, and softw
 | **Tamkeen Stores** | Laravel e-commerce platform, CodeIgniter 3 internal dashboard, and REST APIs for Tamkeen mobile apps |
 | **Business & SaaS Platforms** | Custom admin dashboards, role-based workflows, e-commerce and marketplace features, booking systems, and integrations |
 
-Some client projects are proprietary, so their production source code isn't public. Explore the projects and demos on my **[portfolio](https://sajidkhan.vercel.app)**. For my full experience and qualifications, [view my latest résumé in the portfolio repository](https://github.com/SajidRKhan/sajidkhan/blob/main/public/resume.pdf).
+Some client projects are proprietary, so their production source code isn't public. Explore the projects and demos on my **[portfolio](https://sajidkhan.vercel.app)**. For my full experience and qualifications, [view my latest résumé in the portfolio repository](https://github.com/SajidRKhan/sajidkhan/blob/main/public/Sajid_Khan_CV.pdf).
 
 ### Let's build something useful
 
